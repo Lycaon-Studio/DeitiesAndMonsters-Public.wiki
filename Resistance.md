@@ -2,8 +2,9 @@
 
 Contains very few properties.
 
-- [DamageType](https://github.com/andr9528/DeitiesAndMonsters/wiki/DamageTypes)
+- [DamageType](https://github.com/Wolfrite/DeitiesAndMonsters/wiki/DamageTypes)
   - The type that this resistance is reducing or increasing.
+
 - Amount
   - Typically between 100 and -100. Doesn't actually have a limit.
   - Values over 100% as no additional effect, other than protecting from reductions.

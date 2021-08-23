@@ -4,6 +4,10 @@ Welcome to the Deities And Monsters wiki!
 
 You DAM well are gonna like it!
 
+## Game Objective
+
+Protect your Temple from the invading monsters.
+
 ## Planned Versions
 
 - v1.0.0
@@ -29,3 +33,19 @@ You DAM well are gonna like it!
   - Towers with Affinity for Atlantean Mythology Deities.
     - Focused on Heroes Tower Defence Mechanics.
   - Monsters Associated with Atlantean Mythology.
+
+## Planned Used Technologies
+
+- Steam Cloud Saves
+  - Saves the Deities Levels for cross device play.
+  - [Steam Cloud Documentation](https://partner.steamgames.com/doc/features/cloud)
+- Entity Framework Core
+  - Used for tracking and saving changes while playing.
+  - Saves to a SQLite database by the game files.
+- Unity
+  - Game Engine of Choice, primarily because of C#.
+- Harmony 2
+  - To support modifications later one.
+  - [Harmony Documentation](https://harmony.pardeike.net/articles/intro.html)
+- (SignalR)
+  - For communication from API's to Client.
