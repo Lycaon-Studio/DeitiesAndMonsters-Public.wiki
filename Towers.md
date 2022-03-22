@@ -1,5 +1,8 @@
 # Towers
 
+
+
+## Properties
 Has a number of properties, some, if not all, of which is listed below.
 
 - Range
@@ -12,7 +15,7 @@ Has a number of properties, some, if not all, of which is listed below.
 
 - Damage
   - Is a List containing minimum one Damage instance.
-  - Only one [Damage](https://github.com/Wolfrite/DeitiesAndMonsters/wiki/Damage) instance of each [DamageType](https://github.com/Wolfrite/DeitiesAndMonsters/wiki/DamageTypes) can exist.
+  - Only one [Damage](https://github.com/Wolfrite/DeitiesAndMonsters/wiki/Damage) instance of each [DamageType](https://github.com/Wolfrite/DeitiesAndMonsters/wiki/Tag) can exist.
   - Multiple Damage instances, means it deals damage of multiple types.
 
 - CriticalChance
@@ -58,11 +61,11 @@ Has a number of properties, some, if not all, of which is listed below.
 
 - Resistance
   - Is a List of [Resistances](https://github.com/Wolfrite/DeitiesAndMonsters/wiki/Resistance).
-  - Any [DamageType](https://github.com/Wolfrite/DeitiesAndMonsters/wiki/DamageTypes) without a Resistance object, will be counted as a 0% resistance, meaning neither a increase or decrease in damage taken.
+  - Any [DamageType](https://github.com/Wolfrite/DeitiesAndMonsters/wiki/Tag) without a Resistance object, will be counted as a 0% resistance, meaning neither a increase or decrease in damage taken.
 
 - Abilities
   - Is a List, which can be empty, of [Abilities](https://github.com/Wolfrite/DeitiesAndMonsters/wiki/Ability).
-  - A tower can have multiple Abilities, unlocked at different Levels.
+  - A tower can have multiple Abilities, unlocked at different Levels, or via different [Boons](https://github.com/Wolfrite/DeitiesAndMonsters/wiki/Boon)
 
 - Location
   - Is the towers location of the map.
