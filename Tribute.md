@@ -7,7 +7,7 @@ Tributes have a chance to drop by monsters.
 In the players temple, priest are employed and will travels out along the path and bring back dropped tributs.
 Amount of priests employed start out low, but more can be hired, to increase rate of gathering dropped tributes.
 
-A priests movement speed is heavily reduced if monsters are closeby, being slowed by up to 50% of base speedk, depending on distance to monsters.
+A priests movement speed is heavily reduced if monsters are closeby, being slowed by up to 50% of base speed, depending on distance to monsters.
 
 ## Boons
 
