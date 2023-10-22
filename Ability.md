@@ -5,8 +5,8 @@ Contains a number properties to setup limitation as to when they can be used, an
 ## Properties
 
 - ElementId
-    - A uniquely named id for the Ability as a string.
-    - Used to bind different references to one another.
+  - A uniquely named id for the Ability as a string.
+  - Used to bind different references to one another.
 
 - UsesDeityLevel
   - Is a Boolean.
@@ -48,6 +48,6 @@ Contains a number properties to setup limitation as to when they can be used, an
   - Is a list of Boons required for Ability to be active on assosiated tower.
 
 - RequireBoons
- - Is a Readonly Boolean.
- - Simply tells if 'Boons' list is empty or not.
- - Is always false, if 'IsMonsterAbility' is true
+- Is a Readonly Boolean.
+- Simply tells if 'Boons' list is empty or not.
+- Is always false, if 'IsMonsterAbility' is true

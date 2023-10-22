@@ -1,16 +1,16 @@
 # Towers
 
-
-
 ## Properties
+
 Has a number of properties, some, if not all, of which is listed below.
 
 - Range
-  - Monsters inside the Range will be attacked by the Tower.
+  - Range of the tower, wherein monsters attacked by the towers normal attack.
   - Uses a Int.
 
 - Attack Speed
   - Denoted in attacks per seconds.
+  - Increases to Attack speed have dimminising returns, but no hard cap.
   - Uses a Float.
 
 - Damage
@@ -29,12 +29,12 @@ Has a number of properties, some, if not all, of which is listed below.
   - Is a Float, where 1.0 means no additional damage is dealt on critical attack.
   - Is supplied together with the Damage list, Ability List and Critical chance on damage calculation.
 
-- Health
+- Health (Deprecated)
   - If a Tower is out of health, than it will cease attacking for a set amount of time.
   - Not all Monsters attack or deal damage to towers.
   - Uses a Float, but always displays it rounded up.
 
-- Recovery
+- Recovery (Deprecated)
   - Controls amount of health returned every seconds to the tower.
   - If a tower that has been reduced to 0 health, is healed to above 75% HP than it will re-engage monsters.
   - Uses a Float, where 0.0 means no health is regained each second.
@@ -59,8 +59,13 @@ Has a number of properties, some, if not all, of which is listed below.
   - Is increased when experience reaches the needed amount.
   - Is a Reference to a [Level](https://github.com/Wolfrite/DeitiesAndMonsters/wiki/Level)
 
-- Resistance
+- Resistance (Deprecated)
   - Is a List of [Resistances](https://github.com/Wolfrite/DeitiesAndMonsters/wiki/Resistance).
+  - Any [DamageType](https://github.com/Wolfrite/DeitiesAndMonsters/wiki/Tag) without a Resistance object, will be counted as a 0% resistance, meaning neither a increase or decrease in damage taken.
+
+- Resistance Penetration
+  - Is a List of [Resistances](https://github.com/Wolfrite/DeitiesAndMonsters/wiki/Resistance), of which the tower penetrates some part of.
+    - A value of 50%, means that an enemy with 20% Lightning resistance, will for the damage calculation, only have 10%.
   - Any [DamageType](https://github.com/Wolfrite/DeitiesAndMonsters/wiki/Tag) without a Resistance object, will be counted as a 0% resistance, meaning neither a increase or decrease in damage taken.
 
 - Abilities

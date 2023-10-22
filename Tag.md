@@ -5,8 +5,8 @@ Tags are things that can be improved via different sources, like eg. [Boons](htt
 ## Properties
 
 - ElementId
-    - A uniquely named id for the Tag as a string.
-    - Used to bind different references to one another.
+  - A uniquely named id for the Tag as a string.
+  - Used to bind different references to one another.
 
 - Name
   - Name of the Content as a string.
@@ -15,8 +15,6 @@ Tags are things that can be improved via different sources, like eg. [Boons](htt
 - Description
   - Description of the Content as a string.
   - Uses Localization to support multiple languages.
-
-
 
 ## Damage Types
 
@@ -41,11 +39,11 @@ The types and when they are planned to be added are listed below.
 
 Other tags that can alter effect on Towers, Monster and Units via eg. [Boons](https://github.com/Wolfrite/DeitiesAndMonsters/wiki/Boon)
 
- - Projectile
- - Chain
- - Area of Effect
- - Critical Chance
- - Critical Effect
- - Recovery
- - Health
- - Movement
+- Projectile
+- Chain
+- Area of Effect
+- Critical Chance
+- Critical Effect
+- Recovery
+- Health
+- Movement
